@@ -1,1 +1,1 @@
-TsBundler 
+TsBundler supports Typescript file compilation through the use of [Ts2Js](https://github.com/ToddThomson/Ts2Js)
