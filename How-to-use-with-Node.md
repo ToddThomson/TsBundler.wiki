@@ -3,7 +3,8 @@ import * as tsb from "tsbundler";
 
 var bundlerOptions: BundlerOptions  = {
     logLevel: 0,
-    verbose: true
+    verbose: true,
+    outputToDisk: true
 };
 
 var bundleBuilder = tsb.builder( "./src", bundlerOptions );
