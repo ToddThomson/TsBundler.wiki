@@ -1,5 +1,5 @@
 #TsBunder
-> TsBundler provides bundling of Typescript external modules into a single module typescript file. TsBundler  supports cache optimized, minified builds and supports Typescript 2.0
+> TsBundler provides bundling of Typescript external modules into a single module typescript file. TsBundler  supports cache optimized, minified builds and supports Typescript 2.1.
 
 ## Why TsBundler?
 Today's javascript developers need the ability to package and organize production code using modules (AMD, Common JS for ES5). Developers using Typescript, who want to use ES6 features transpiled to ES5 are faced with a problem - each external module is compiled to an individual javascript file.
